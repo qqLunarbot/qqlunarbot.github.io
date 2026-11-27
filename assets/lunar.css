@@ -1,0 +1,1096 @@
+:root {
+  color-scheme: light;
+  --lunar-moon-fill: radial-gradient(circle at 68% 27%, #fff1ca, #e6c6ef 75%);
+  --theme-color: #4f5cb0;
+  --color-text: #34394e;
+  --heading-color: #252c4b;
+  --line-height: 1.8;
+  --content-max-width: 880px;
+  --content-margin-inline: clamp(14px, 3vw, 40px);
+  --sidebar-bg: #efedfa;
+  --sidebar-border-color: rgb(80 70 144 / 18%);
+  --sidebar-name-color: #32295f;
+  --sidebar-link-color: #414064;
+  --sidebar-link-color-active: #3d297d;
+  --sidebar-toggle-bg: #e8e2fa;
+  --sidebar-toggle-bg-hover: #dcd2f7;
+  --sidebar-toggle-color: #514287;
+  --sidebar-toggle-color-hover: #3d297d;
+}
+
+html {
+  background-color: #e1e8f7;
+}
+
+html::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: url('../image/background.jpg') center / 100% 100% no-repeat;
+  pointer-events: none;
+  content: "";
+}
+
+.markdown-section {
+  margin-bottom: var(--content-margin-inline);
+  padding: clamp(20px, 4vw, 46px);
+  border: 1px solid rgb(255 255 255 / 80%);
+  border-radius: 16px;
+  background: rgb(255 255 255 / 50%);
+  box-shadow: 0 8px 28px rgb(49 61 107 / 10%);
+}
+
+.sidebar {
+  background-image: linear-gradient(155deg, #f5f2ff, #eeedfb 55%, #e8edf9);
+}
+
+.sidebar .app-name {
+  margin-block: 1.25rem 1rem;
+  font-size: 1.25rem;
+}
+
+.sidebar .app-name-link::before {
+  display: inline-grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-inline-end: .45rem;
+  place-items: center;
+  vertical-align: .08em;
+  border-radius: 8px;
+  background: #e7ddfb;
+  color: #564097;
+  font-size: .85rem;
+  content: "✦";
+}
+
+.sidebar .search input {
+  border: 1px solid #dcd5f0;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 80%);
+  color: #332b55;
+}
+
+.sidebar .search input:focus {
+  border-color: #7865b7;
+}
+
+.sidebar .sidebar-nav li {
+  margin: .24rem 0;
+}
+
+.sidebar .sidebar-nav li > a {
+  padding: .46rem .75rem;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  text-decoration: none;
+}
+
+.sidebar .sidebar-nav li > a:hover {
+  background: rgb(255 255 255 / 62%);
+  color: var(--sidebar-link-color-active);
+}
+
+.sidebar .sidebar-nav li.active[aria-current="page"] > a.page-link {
+  border-color: #d8c9f7;
+  background: #e7defa;
+  color: var(--sidebar-link-color-active);
+  font-weight: 650;
+}
+
+.sidebar .sidebar-nav a:focus-visible {
+  outline-offset: 1px;
+}
+
+.sidebar .sidebar-nav a:focus-visible,
+.markdown-section a:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 4px;
+}
+
+.markdown-section .home-hero {
+  margin-bottom: 1.75rem;
+  padding: clamp(12px, 2.5vw, 26px) 0 1.75rem;
+  border-bottom: 1px solid rgb(85 95 150 / 16%);
+  text-align: center;
+}
+
+.markdown-section .home-logo {
+  display: block;
+  width: 144px;
+  max-width: 70%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto 1.125rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgb(49 61 107 / 16%);
+}
+
+.markdown-section .home-hero h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.8rem, 4.5vw, 2.65rem);
+}
+
+.markdown-section .home-hero p {
+  margin: 0;
+  color: #5b6486;
+}
+
+@media (max-width: 600px) {
+  .markdown-section {
+    border-radius: 12px;
+  }
+}
+.markdown-section:has(.lunar-home) {
+  --content-max-width: 1080px;
+  padding: clamp(14px, 2.5vw, 28px);
+}
+
+.markdown-section .lunar-home .home-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 350px;
+  overflow: hidden;
+  margin: 0;
+  padding: clamp(22px, 4.3vw, 54px);
+  border: 1px solid rgb(255 255 255 / 15%);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 77% 44%, #555b9b 0%, transparent 47%),
+    linear-gradient(120deg, #191e41, #2d2858);
+  color: #f6f4ff;
+  text-align: left;
+}
+
+.lunar-home .home-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: radial-gradient(circle, #efebff 0 1px, transparent 1.4px);
+  background-size: 62px 58px;
+  mask-image: linear-gradient(105deg, transparent 20%, #000);
+  opacity: .22;
+  content: "";
+}
+
+.markdown-section .lunar-home .home-hero h1 {
+  margin: 0 0 1rem;
+  color: #f6f4ff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3rem, 6.1vw, 5.5rem);
+  font-weight: 600;
+  line-height: .95;
+  letter-spacing: -.05em;
+}
+
+.lunar-home h1 span {
+  display: block;
+  margin-top: .65rem;
+  color: #e3ddfa;
+  font-family: system-ui, sans-serif;
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: .08em;
+}
+
+.markdown-section .lunar-home .home-hero p {
+  color: #ebe7fa;
+  font-size: 1rem;
+}
+
+.lunar-portrait {
+  position: relative;
+  display: grid;
+  width: min(100%, 250px);
+  aspect-ratio: 1;
+  place-items: center;
+  justify-self: center;
+}
+
+.lunar-portrait::before,
+.lunar-portrait::after,
+.lunar-orbit {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(230 222 255 / 35%);
+  border-radius: 50%;
+  content: "";
+}
+
+.lunar-portrait::after {
+  inset: 9%;
+  border-style: dashed;
+  opacity: .65;
+}
+
+.lunar-orbit {
+  inset: 31% -11%;
+  transform: rotate(-27deg);
+}
+
+.markdown-section .lunar-home .home-logo {
+  z-index: 1;
+  width: 70%;
+  margin: 0;
+  border-color: #f4ecff;
+  box-shadow: 0 0 45px rgb(216 203 255 / 40%), 0 12px 28px #242047;
+}
+
+.lunar-spark {
+  position: absolute;
+  color: #f4dcaa;
+  line-height: 1;
+}
+
+.lunar-spark-top {
+  top: 6%;
+  right: 8%;
+  font-size: 1.65rem;
+}
+
+.lunar-spark-bottom {
+  bottom: 12%;
+  left: 8%;
+  font-size: 1.4rem;
+}
+
+.lunar-chat-collection {
+  display: grid;
+  gap: clamp(14px, 2.4vw, 24px);
+}
+
+.lunar-chat {
+  display: grid;
+  gap: .85rem;
+  padding: clamp(14px, 2.8vw, 28px);
+  border: 1px solid #e6def5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(69 53 115 / 6%);
+}
+
+.lunar-message {
+  display: flex;
+  align-items: end;
+  gap: .5rem;
+  width: fit-content;
+  max-width: 82%;
+  min-width: 0;
+}
+
+.lunar-message-reply {
+  justify-self: end;
+}
+
+.lunar-message-body {
+  min-width: 0;
+}
+
+.lunar-message-name {
+  display: block;
+  color: #565778;
+  font-size: .875rem;
+}
+
+.lunar-message-reply .lunar-message-name {
+  text-align: right;
+}
+
+.markdown-section .lunar-message-avatar {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.markdown-section .lunar-message p {
+  margin: .15rem 0 0;
+  padding: .55rem .8rem;
+  border-radius: 12px 12px 12px 4px;
+  background: #e9ecfb;
+  color: #22223f;
+  overflow-wrap: anywhere;
+}
+
+.markdown-section .lunar-message-reply p {
+  border-radius: 12px 12px 4px 12px;
+  background: #eee6fd;
+}
+
+.markdown-section .lunar-message-sticker {
+  display: block;
+  width: min(170px, 100%);
+  height: auto;
+  margin: .15rem 0 0 auto;
+  border-radius: 8%;
+}
+
+@media (max-width: 600px) {
+  .lunar-message {
+    max-width: 94%;
+  }
+}
+
+.lunar-faq {
+  --lunar-ink: #22223f;
+  --lunar-muted: #565778;
+  --lunar-line: rgb(89 79 150 / 16%);
+  --lunar-paper: rgb(252 251 255 / 88%);
+  padding: clamp(16px, 2.8vw, 28px);
+  border: 1px solid var(--lunar-line);
+  border-radius: 16px;
+  background: var(--lunar-paper);
+}
+
+.lunar-faq details {
+  border-top: 1px solid var(--lunar-line);
+}
+
+.lunar-faq summary {
+  padding: .75rem .1rem;
+  color: var(--lunar-ink);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.lunar-faq summary:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 2px;
+}
+
+.markdown-section .lunar-faq details p {
+  margin: 0 0 .85rem;
+  color: var(--lunar-muted);
+}
+
+@media (max-width: 620px) {
+  .markdown-section .lunar-home .home-hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    text-align: center;
+  }
+
+  .lunar-portrait {
+    grid-row: 1;
+    width: min(62%, 175px);
+  }
+}
+
+.lunar-home {
+  display: grid;
+  gap: clamp(14px, 2.2vw, 24px);
+}
+
+.lunar-phases {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  width: fit-content;
+  margin-top: 1.35rem;
+  color: #f3ddba;
+}
+
+.lunar-phases::before,
+.lunar-phases::after {
+  width: 1.15rem;
+  height: 1px;
+  background: currentColor;
+  opacity: .42;
+  content: "";
+}
+
+.lunar-phases span {
+  width: .55rem;
+  height: .55rem;
+  border: 1px solid rgb(243 221 186 / 60%);
+  border-radius: 50%;
+}
+
+.lunar-phases span:nth-child(2) {
+  box-shadow: inset -3px 0 currentColor;
+}
+
+.lunar-phases span:nth-child(3) {
+  background: currentColor;
+  box-shadow: 0 0 10px rgb(243 221 186 / 55%);
+}
+
+.lunar-phases span:nth-child(4) {
+  box-shadow: inset 3px 0 currentColor;
+}
+
+.lunar-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.5vw, 16px);
+}
+
+.markdown-section .lunar-card {
+  --card-accent: #55419e;
+  --card-tint: #eee8ff;
+  display: grid;
+  align-content: start;
+  gap: .3rem;
+  padding: clamp(14px, 2.1vw, 22px);
+  border: 1px solid rgb(89 79 150 / 16%);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fff, rgb(250 248 255 / 86%));
+  color: #525474;
+  font-size: .9rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgb(40 37 93 / 5%);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.markdown-section .lunar-card:nth-child(2) {
+  --card-accent: #3b52a0;
+  --card-tint: #e8edff;
+}
+
+.markdown-section .lunar-card:nth-child(3) {
+  --card-accent: #743f89;
+  --card-tint: #f4e7fa;
+}
+
+.markdown-section .lunar-card:nth-child(4) {
+  --card-accent: #4b438a;
+  --card-tint: #eae7fb;
+}
+
+.markdown-section .lunar-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--card-accent);
+  box-shadow: 0 10px 20px rgb(40 37 93 / 10%);
+}
+
+.lunar-card strong {
+  color: #22223f;
+  font-size: 1.05rem;
+}
+
+.lunar-card-icon {
+  display: grid;
+  width: 2.3rem;
+  height: 2.3rem;
+  margin-bottom: .35rem;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--card-tint);
+  color: var(--card-accent);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+@media (max-width: 1000px) {
+  .lunar-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .lunar-phases {
+    margin-inline: auto;
+  }
+
+  .lunar-links {
+    grid-template-columns: 1fr;
+  }
+
+  .markdown-section .lunar-card {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: .75rem;
+  }
+
+  .lunar-card-icon {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .markdown-section .lunar-card,
+  .markdown-section .lunar-card:hover {
+    transform: none;
+    transition: none;
+  }
+}
+
+.lunar-guide-contact {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .65fr);
+  align-items: center;
+  gap: 1rem;
+  overflow: hidden;
+  padding: clamp(22px, 5vw, 46px);
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 83% 50%, #564a89, transparent 54%),
+    linear-gradient(120deg, #1c2147, #30295e);
+  color: #faf5ff;
+}
+
+.markdown-section .lunar-guide-contact h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: clamp(1.12rem, 2.8vw, 1.5rem);
+}
+
+.markdown-section .lunar-guide-contact h2::after {
+  content: none;
+}
+
+.markdown-section .lunar-qq-number {
+  margin: .3rem 0 1rem;
+  color: #f1e7ff;
+  font: 600 clamp(1.4rem, 4vw, 2.25rem)/1.3 ui-monospace, Consolas, monospace;
+  letter-spacing: .035em;
+}
+
+.markdown-section .lunar-qq-button {
+  display: inline-block;
+  padding: .52rem .95rem;
+  border-radius: 9px;
+  background: #e9dfff;
+  color: #33265a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.markdown-section .lunar-qq-button:hover {
+  background: #fff;
+}
+
+.markdown-section .lunar-qq-button:focus-visible {
+  outline-color: #f5eaff;
+}
+
+.lunar-guide-art {
+  position: relative;
+  display: grid;
+  width: min(100%, 156px);
+  aspect-ratio: 1;
+  place-items: center;
+  justify-self: center;
+}
+
+.lunar-guide-art::before,
+.lunar-guide-art::after {
+  position: absolute;
+  inset: 6%;
+  border: 1px solid rgb(231 213 255 / 46%);
+  border-radius: 50%;
+  content: "";
+}
+
+.lunar-guide-art::after {
+  inset: 29% 0;
+  transform: rotate(-30deg);
+}
+
+.lunar-guide-moon {
+  width: 45%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--lunar-moon-fill);
+  box-shadow: 0 0 24px rgb(246 218 255 / 50%);
+}
+
+.lunar-guide-star {
+  position: absolute;
+  top: 9%;
+  right: 12%;
+  color: #f8dfa8;
+}
+
+.markdown-section .lunar-developer-link {
+  display: block;
+  justify-self: start;
+  padding: .8rem 1rem;
+  border: 1px solid #e0d6f4;
+  border-radius: 12px;
+  background: rgb(251 248 255 / 82%);
+  color: #47337e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.markdown-section .lunar-developer-link:hover {
+  border-color: #a190ce;
+  background: #f4edff;
+}
+
+@media (max-width: 560px) {
+  .lunar-guide-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lunar-guide-art {
+    position: absolute;
+    z-index: -1;
+    top: -14px;
+    right: -18px;
+    width: 130px;
+    opacity: .38;
+  }
+}
+
+
+body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > h1 + p {
+  margin: 0 0 1rem;
+  padding: .8rem 1rem;
+  border: 1px solid #ded5f3;
+  border-inline-start: 4px solid #7a62b5;
+  border-radius: 10px;
+  background: #f3edff;
+  color: #382d62;
+  overflow-wrap: anywhere;
+}
+
+body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .65rem;
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > ul > li,
+.markdown-section > .lunar-guide-answer {
+  margin: 0;
+  min-width: 0;
+  padding: .8rem 1rem;
+  border: 1px solid #e1d8f3;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fff, #f7f3ff);
+  color: #302b53;
+  overflow-wrap: anywhere;
+}
+
+body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > ul > li::marker {
+  color: #7860b2;
+}
+
+body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > ul > li:first-child {
+  border-color: #d6c9f4;
+  background: linear-gradient(145deg, #fbf8ff, #eee7fd);
+}
+
+.markdown-section .lunar-feature-grid {
+  display: grid;
+  gap: clamp(10px, 1.6vw, 16px);
+  width: min(100%, 710px);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-section .lunar-feature {
+  --feature-accent: #4c448f;
+  --feature-line: rgb(107 92 177 / 23%);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr);
+  align-items: center;
+  gap: clamp(12px, 3vw, 30px);
+  min-height: clamp(124px, 17vh, 156px);
+  overflow: hidden;
+  margin: 0;
+  padding: clamp(14px, 3vw, 30px);
+  border: 1px solid rgb(92 79 154 / 17%);
+  border-radius: 20px;
+  background: linear-gradient(140deg, #f7f3ff, #e5defa);
+  color: #2f2b52;
+}
+
+.markdown-section .lunar-feature:nth-child(even) {
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+}
+
+.markdown-section .lunar-feature-voice {
+  --feature-accent: #3e5292;
+  background: linear-gradient(145deg, #eef3ff, #e2e8ff);
+}
+
+.markdown-section .lunar-feature-bond {
+  --feature-accent: #79428f;
+  background: linear-gradient(145deg, #fcf7ff, #f0e1fa);
+}
+
+.markdown-section .lunar-feature-moon {
+  --feature-accent: #f2d9a8;
+  --feature-line: rgb(241 224 255 / 28%);
+  background:
+    radial-gradient(ellipse at 19% 30%, #655799, transparent 62%),
+    linear-gradient(125deg, #2c2859, #211f43);
+  color: #fff6ff;
+}
+
+.lunar-feature-art {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  width: clamp(3.4rem, 7vw, 5.1rem);
+  aspect-ratio: 1;
+  place-items: center;
+  justify-self: center;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 32%;
+  background: rgb(255 255 255 / 55%);
+  box-shadow: 0 10px 32px rgb(69 48 115 / 10%);
+  color: var(--feature-accent);
+  font: 650 clamp(1.65rem, 3vw, 2.5rem)/1 system-ui, sans-serif;
+}
+
+.lunar-feature-art::before,
+.lunar-feature-art::after {
+  position: absolute;
+  z-index: -1;
+  inset: -25%;
+  border: 1px solid var(--feature-line);
+  border-radius: 50%;
+  pointer-events: none;
+  content: "";
+}
+
+.lunar-feature-art::after {
+  inset: 22% -39%;
+  transform: rotate(-32deg);
+}
+
+.lunar-feature:nth-child(even) .lunar-feature-art {
+  grid-column: 1;
+}
+
+.lunar-feature-chat .lunar-feature-art span {
+  position: relative;
+  padding: .14em .32em;
+  border: 1.5px solid currentColor;
+  border-radius: .35em;
+  font-size: .46em;
+}
+
+.lunar-feature-chat .lunar-feature-art span::after {
+  position: absolute;
+  bottom: -.21em;
+  left: .35em;
+  width: .32em;
+  height: .32em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  background: #f3eeff;
+  transform: rotate(45deg);
+  content: "";
+}
+
+.lunar-feature-moon .lunar-feature-art {
+  border-color: rgb(255 255 255 / 27%);
+  background: rgb(255 255 255 / 11%);
+}
+
+.markdown-section .lunar-feature p {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  color: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.markdown-section .lunar-feature:nth-child(even) p {
+  grid-column: 2;
+}
+
+@media (max-width: 620px) {
+  .markdown-section .lunar-feature,
+  .markdown-section .lunar-feature:nth-child(even) {
+    grid-template-columns: minmax(0, 1fr) 3.4rem;
+    min-height: 108px;
+  }
+
+  .lunar-feature:nth-child(even) .lunar-feature-art {
+    grid-column: 2;
+  }
+
+  .markdown-section .lunar-feature:nth-child(even) p {
+    grid-column: 1;
+  }
+}
+
+.lunar-effects {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lunar-effect {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: #a085f5;
+  clip-path: polygon(50% 0, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0 50%, 36% 36%);
+}
+
+.lunar-effect-ripple {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #ae93fa;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 9px rgb(160 133 245 / 55%), inset 0 0 7px rgb(160 133 245 / 35%);
+  clip-path: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lunar-effects {
+    display: none;
+  }
+}
+
+.markdown-section:not(:has(> .lunar-home)) > h1:first-child {
+  --banner-pad: clamp(1.4rem, 3.5vw, 2.5rem);
+  --banner-art-size: clamp(2.8rem, 8vw, 5rem);
+  --banner-orbit-color: rgb(232 218 255 / 45%);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin: 0 0 1rem;
+  padding: var(--banner-pad);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle closest-side, transparent 97%, var(--banner-orbit-color) 98%, transparent 100%)
+      right var(--banner-pad) center / var(--banner-art-size) var(--banner-art-size) no-repeat,
+    radial-gradient(ellipse at 85% 35%, #6556a2, transparent 55%),
+    linear-gradient(120deg, #1c2147, #312961);
+  color: #f9f5ff;
+  font-size: clamp(1.375rem, 1.1rem + .65vw, 1.625rem);
+  font-weight: 600;
+  line-height: 1.35;
+
+  &::before,
+  &::after {
+    position: absolute;
+    top: 50%;
+    pointer-events: none;
+    content: "";
+  }
+
+  &::before {
+    right: calc(var(--banner-pad) + var(--banner-art-size) * .275);
+    width: calc(var(--banner-art-size) * .45);
+    aspect-ratio: 1;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background: var(--lunar-moon-fill);
+    box-shadow: 0 0 14px rgb(246 218 255 / 48%);
+  }
+
+  &::after {
+    right: calc(var(--banner-pad) - var(--banner-art-size) * .04);
+    width: calc(var(--banner-art-size) * 1.08);
+    height: calc(var(--banner-art-size) * .42);
+    transform: translateY(-50%) rotate(-30deg);
+    border: 1px solid var(--banner-orbit-color);
+    border-radius: 50%;
+  }
+
+  & > a {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: .55rem;
+    min-width: 0;
+    padding-inline-end: calc(var(--banner-art-size) + .55rem);
+    color: inherit;
+    font-weight: inherit;
+
+    &:focus-visible {
+      outline-color: #f9f5ff;
+    }
+
+    &::before {
+      flex: 0 0 1.5rem;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: .48rem;
+      background: #ece3fb;
+      content: "";
+    }
+
+    &::after {
+      position: absolute;
+      inset: 50% auto auto .4375rem;
+      width: .625rem;
+      height: .625rem;
+      transform: translateY(-50%);
+      background: #7655a8;
+      clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
+      pointer-events: none;
+      content: "";
+    }
+
+    & > span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    & > span::after {
+      position: absolute;
+      top: calc(50% - var(--banner-art-size) * .36);
+      right: calc(var(--banner-art-size) * .08);
+      width: clamp(.4rem, .9vw, .6rem);
+      aspect-ratio: 1;
+      background: #f8dfa8;
+      clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
+      pointer-events: none;
+      content: "";
+    }
+  }
+}
+
+.markdown-section:has(+ .lunar-pagination) {
+  margin-bottom: 0;
+}
+
+.lunar-pagination {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .6rem;
+  width: var(--content-max-width);
+  max-width: calc(100% - var(--content-margin-inline) * 2);
+  margin: .65rem auto var(--content-margin-inline);
+  padding-inline: clamp(4px, 1vw, 12px);
+}
+
+.lunar-pagination .lunar-pagination-link {
+  display: grid;
+  align-content: center;
+  gap: .1rem;
+  min-width: min(100%, 7.65rem);
+  max-width: 100%;
+  min-height: 46px;
+  padding: .35rem .86rem;
+  border: 1px solid rgb(60 44 109 / 20%);
+  border-radius: 999px;
+  background: linear-gradient(140deg, #9e84fc, #5941e0);
+  box-shadow: 0 3px 8px rgb(53 39 99 / 16%);
+  color: #fff;
+  font-size: .85rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  text-align: center;
+}
+
+.lunar-pagination .lunar-pagination-link:hover {
+  background: #655bf7;
+  color: #fff;
+}
+
+.lunar-pagination .lunar-pagination-link:focus-visible {
+  outline: 2px solid #5a4a94;
+  outline-offset: 3px;
+}
+
+.lunar-pagination-prev {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.lunar-pagination-next {
+  grid-column: 2;
+  justify-self: end;
+}
+
+.lunar-pagination-caption {
+  color: #f0e8ff;
+  font-size: .75rem;
+}
+
+.lunar-pagination-link strong {
+  color: #fff;
+  font-weight: 500;
+}
+
+.lunar-can-scroll .lunar-scroll-end {
+  height: calc(3.85rem + env(safe-area-inset-bottom, 0px));
+}
+
+.lunar-scroll-controls {
+  position: fixed;
+  z-index: 90;
+  right: max(.75rem, calc(env(safe-area-inset-right, 0px) + .4rem));
+  bottom: max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .4rem));
+  display: flex;
+  gap: .45rem;
+}
+
+.lunar-scroll-controls[hidden] {
+  display: none;
+}
+
+.lunar-scroll-controls .lunar-scroll-button[type="button"] {
+  display: grid;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  place-items: center;
+  border: 1px solid #e0d8f0;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgb(74 57 120 / 14%);
+  color: #4f397e;
+  font: 650 1.35rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .lunar-scroll-controls .lunar-scroll-button[type="button"]:hover {
+    background: #f0eaff;
+    outline: none;
+  }
+}
+
+.lunar-scroll-controls .lunar-scroll-button[type="button"]:focus-visible {
+  outline: 2px solid #7655a8;
+  outline-offset: 2px;
+}
+
+.markdown-section > .lunar-guide-answer {
+  margin-top: .65rem;
+}
+
+.lunar-guide-answer > :first-child {
+  margin-top: 0;
+}
+
+.lunar-guide-answer > :last-child {
+  margin-bottom: 0;
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunar 使用文档</title>
+  <link rel="stylesheet" href="./assets/core.min.css">
+  <link rel="stylesheet" href="./assets/lunar.css">
+</head>
+<body class="loading">
+  <div id="app">正在加载文档…</div>
+  <script>
+    window.$docsify = {
+      name: 'Lunar 使用文档',
+      loadSidebar: true,
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        paths: 'auto',
+        placeholder: '搜索文档',
+        noData: '没有找到匹配内容'
+      }
+    };
+  </script>
+  <script src="./assets/lunar-pagination.js"></script>
+  <script src="./assets/lunar-scroll.js"></script>
+  <script src="./assets/docsify.min.js"></script>
+  <script src="./assets/search.min.js"></script>
+  <script src="./assets/lunar-effects.js" defer></script>
+</body>
+</html>
+
