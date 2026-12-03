@@ -332,6 +332,48 @@ html::before {
   border-radius: 8%;
 }
 
+
+.lunar-message-voice {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  width: fit-content;
+  margin: .15rem 0 .3rem auto;
+  padding: .4rem .7rem .4rem .45rem;
+  border: 1px solid #e1d8f4;
+  border-radius: 12px;
+  background: #f5effd;
+  color: #4c3b78;
+  font-size: .9rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.lunar-voice-play {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: #e6dcf7;
+}
+
+.lunar-voice-play::before {
+  width: .55rem;
+  height: .65rem;
+  margin-inline-start: .08rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  content: "";
+}
+
+.lunar-voice-wave {
+  width: 1.65rem;
+  height: .68rem;
+  background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px);
+  clip-path: polygon(0 28%, 15% 28%, 15% 7%, 30% 7%, 30% 31%, 45% 31%, 45% 0, 60% 0, 60% 20%, 75% 20%, 75% 9%, 90% 9%, 90% 35%, 100% 35%, 100% 65%, 90% 65%, 90% 91%, 75% 91%, 75% 80%, 60% 80%, 60% 100%, 45% 100%, 45% 69%, 30% 69%, 30% 93%, 15% 93%, 15% 72%, 0 72%);
+}
+
 @media (max-width: 600px) {
   .lunar-message {
     max-width: 94%;
@@ -1093,4 +1135,195 @@ body:is([data-page="menu.md"], [data-page="/menu.md"]) .markdown-section > ul > 
 
 .lunar-guide-answer > :last-child {
   margin-bottom: 0;
+}
+
+
+/* Personality introduction on the conversation page */
+.lunar-traits {
+  container-type: inline-size;
+  margin: 0 0 clamp(1.25rem, 3vw, 2rem);
+  padding: clamp(1rem, 2.6vw, 1.65rem);
+  border: 1px solid #dcd7f0;
+  border-radius: 16px;
+  color: #282a49;
+  background: radial-gradient(ellipse at top right, #f2e9fa, transparent 65%),
+    linear-gradient(120deg, #f3f6ff, #fcfaff);
+}
+
+.markdown-section .lunar-traits h2 {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+  color: #323452;
+  font-size: 1.15rem;
+  line-height: 1.45;
+}
+
+.lunar-traits h2::after {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, #c7bde3, transparent);
+  content: "";
+}
+
+.lunar-traits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.lunar-trait + .lunar-trait {
+  margin-inline-start: 1rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid #ddd8ed;
+}
+
+.lunar-trait-icon {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 11px;
+  background: #e3def7;
+  color: #62519d;
+  font: 1.4rem/1 Georgia, serif;
+}
+
+.lunar-trait-tarot {
+  position: relative;
+  background: #dfe8fa;
+  color: #506796;
+  font-size: .85rem;
+}
+
+.lunar-trait-tarot::after {
+  position: absolute;
+  width: .78rem;
+  height: 1.06rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  transform: rotate(12deg);
+  content: "";
+}
+
+.lunar-trait-moon {
+  background: #f0dff0;
+  color: #865c89;
+}
+
+.markdown-section .lunar-trait h3 {
+  margin: .65rem 0 .25rem;
+  color: #323452;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.markdown-section .lunar-trait p {
+  margin: 0;
+  color: #565976;
+  font-size: .9rem;
+  line-height: 1.65;
+}
+
+.markdown-section .lunar-trait code {
+  margin: 0;
+  padding: .05em .28em;
+  border-radius: .3em;
+  background: #e6e4fa;
+  color: #534785;
+  font: inherit;
+}
+
+@container (max-width: 37rem) {
+  .lunar-traits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lunar-trait {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: .8rem;
+  }
+
+  .lunar-trait + .lunar-trait {
+    margin: .8rem 0 0;
+    padding: .8rem 0 0;
+    border-inline-start: 0;
+    border-top: 1px solid #ddd8ed;
+  }
+
+  .lunar-trait-icon {
+    grid-row: span 2;
+    align-self: center;
+  }
+
+  .markdown-section .lunar-trait h3 {
+    margin: 0 0 .12rem;
+  }
+}
+
+/* Developer story and its original screenshots */
+body:is([data-page="developer.md"], [data-page="/developer.md"]) .markdown-section {
+  --story-border: #dcd4ee;
+
+  & > p {
+    line-height: 1.85;
+  }
+
+  & > h1 + p {
+    margin: 0 0 1.1rem;
+    color: #55417e;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  & > blockquote {
+    padding: clamp(.75rem, 2vw, 1.25rem);
+    border: 1px solid var(--story-border);
+    border-inline-start: 3px solid #a692ca;
+    border-radius: 12px;
+    background: #f7f2fc;
+    color: #443758;
+  }
+
+  & > blockquote:has(> p + p) {
+    background: linear-gradient(145deg, #f6f0fc, #f4f6ff);
+  }
+
+  & > p:has(> img:only-child) {
+    width: min(100%, 39rem);
+    margin: clamp(1.15rem, 3vw, 1.9rem) auto;
+    padding: clamp(.3rem, 1.2vw, .65rem);
+    border: 1px solid var(--story-border);
+    border-radius: 15px;
+    background: #fcfaff;
+    box-shadow: 0 7px 20px rgb(69 53 115 / 8%);
+  }
+
+  & > p > img:only-child {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  & > pre[data-lang] {
+    --border-radius: 12px;
+    max-width: 100%;
+    border: 1px solid var(--story-border);
+  }
+
+  & > p:last-child {
+    margin-block-end: 0;
+    color: #61537b;
+    text-align: end;
+  }
+}
+
+@media (max-width: 600px) {
+  body:is([data-page="developer.md"], [data-page="/developer.md"]) .markdown-section {
+    padding-inline: clamp(.85rem, 4vw, 1.2rem);
+  }
 }
