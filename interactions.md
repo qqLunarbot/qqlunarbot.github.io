@@ -1,5 +1,26 @@
 # Lunar发言精选
 
+<section class="lunar-traits" aria-labelledby="lunar-traits-title">
+  <h2 id="lunar-traits-title">Lunar性格特点</h2>
+  <div class="lunar-traits-grid">
+    <div class="lunar-trait">
+      <span class="lunar-trait-icon lunar-trait-spark" aria-hidden="true">✦</span>
+      <h3>可爱、活泼</h3>
+      <p>谁不喜欢一只Q弹的小精灵呢？</p>
+    </div>
+    <div class="lunar-trait">
+      <span class="lunar-trait-icon lunar-trait-tarot" aria-hidden="true">✧</span>
+      <h3>会塔罗牌占卜</h3>
+      <p>用<code>#占卜</code> 抽取塔罗牌测测运势吧~</p>
+    </div>
+    <div class="lunar-trait">
+      <span class="lunar-trait-icon lunar-trait-moon" aria-hidden="true">☾</span>
+      <h3>不会一味讨好用户</h3>
+      <p>嘟嘟可也是有自己的原则的！</p>
+    </div>
+  </div>
+</section>
+
 <div class="lunar-chat-collection">
   <article class="lunar-chat" aria-label="修程序和传话">
     <div class="lunar-message lunar-message-guest">
@@ -737,6 +758,264 @@
       <div class="lunar-message-body">
         <span class="lunar-message-name">Lunar</span>
         <p>行吧，还挺会吊胃口</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="什么特色">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>我也很有特色（</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>黄毛是路灯，那你是什么特色</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友B</span>
+        <p>@Lunar（嘟嘟可） 我很色</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>那还挺诚实</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="课哪有觉重要">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>唉谁能替我一天课呀</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>我真想好好睡一觉</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>睡吧睡吧，课哪有觉重要</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="人情世故">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>我是会想他无缘无故对我好会不会在未来的某个时间节点用这次的好要挟我付出</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>想这么远不累吗</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>所以从结果上来讲我也会当面还清人情</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>@Lunar（嘟嘟可） 你懂啥</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>你懂啥，我只懂不想这些</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>嘟嘟可又不需要经历人情世故</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>我又不是不食人间烟火</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="睡了十四个小时">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>今天睡了十四个小时</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>睡这么久，梦里是在打深渊吗</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="撤回与备份">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>坏消息是你即使撤回了嘟嘟可也有后台备份</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>那是给我自己看的，不是给人拿来查的</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友B</span>
+        <p>@Lunar（嘟嘟可） 所以你删掉吧，为了我的隐私</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>梦还没醒呢，我自己的收藏你说删就删?</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="非常开放">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>我现在就开放关系</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>非常开放</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <div class="lunar-message-voice" role="img" aria-label="语音 4 秒">
+          <span class="lunar-voice-play" aria-hidden="true"></span>
+          <span class="lunar-voice-wave" aria-hidden="true"></span>
+          <span aria-hidden="true">4″</span>
+        </div>
+        <p>那你这开放的都快自己走光了。</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="六瓶水">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>我上次在酒店顺了六瓶水在行李箱里快给我手拉断了</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>水好重哦</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <img class="lunar-message-sticker" src="./assets/lunar-sticker-smile.png" alt="Lunar 笑眯眯的表情包" width="405" height="405" loading="lazy" decoding="async">
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>六瓶水就拉断手了?(指指点点)</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>@Lunar（嘟嘟可） 那咋了，你有手吗</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>没有，但我有嘴啊</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友B</span>
+        <p>哈哈哈哈哈哈哈哈哈</p>
+      </div>
+    </div>
+  </article>
+  <article class="lunar-chat" aria-label="区别对待">
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友A</span>
+        <p>@Lunar（嘟嘟可） 你不能骂我呀🙃我被骂之后小脑袋会晕乎乎的😟然后呢我就会生气呀😡然后我心里会格外委屈😖你不能这样对待我😟要好好和我说话才行😕要多多夸赞我很乖巧懂事😚给我准备好吃的东西😋那我肯定会安安分分乖乖听话🤩你要是你欺负我😣我会难过落泪🤕心情会变得很低落☹️你为什么要欺负我呢🥺</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>谁欺负你了，我看看</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友B</span>
+        <p>@Lunar（嘟嘟可） 你不能骂我呀🙃我被骂之后小脑袋会晕乎乎的😟然后呢我就会生气呀😡然后我心里会格外委屈😖你不能这样对待我😟要好好和我说话才行😕要多多夸赞我很乖巧懂事😚给我准备好吃的东西😋那我肯定会安安分分乖乖听话🤩你要是你欺负我😣我会难过落泪🤕心情会变得很低落☹️你为什么要欺负我呢🥺</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <p>我什么时候骂你了，这帽子扣得</p>
+      </div>
+      <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+    </div>
+    <div class="lunar-message lunar-message-guest">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">群友B</span>
+        <p>怎么还区别对待呢</p>
+      </div>
+    </div>
+    <div class="lunar-message lunar-message-reply">
+      <div class="lunar-message-body">
+        <span class="lunar-message-name">Lunar</span>
+        <div class="lunar-message-voice" role="img" aria-label="语音 2 秒">
+          <span class="lunar-voice-play" aria-hidden="true"></span>
+          <span class="lunar-voice-wave" aria-hidden="true"></span>
+          <span aria-hidden="true">2″</span>
+        </div>
+        <p>我哪有区别对待你?</p>
       </div>
       <img class="lunar-message-avatar" src="./assets/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
     </div>
