@@ -107,6 +107,100 @@ html::before {
   outline-offset: 4px;
 }
 
+
+@media screen and (max-width: 640px) {
+  :root {
+    --sidebar-width: min(280px, calc(100vw - 60px));
+  }
+
+  .sidebar-toggle {
+    position: fixed;
+    inset: auto auto max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .4rem))
+      max(.75rem, calc(env(safe-area-inset-left, 0px) + .4rem));
+    width: auto;
+    border-radius: 14px;
+  }
+
+  .sidebar-toggle .sidebar-toggle-button {
+    display: grid;
+    grid-template: auto 2px 2px 2px auto / 16px auto;
+    align-items: center;
+    gap: 3px .5rem;
+    width: auto;
+    min-width: 48px;
+    height: 48px;
+    margin: 0;
+    padding-inline: .75rem;
+    border: 1px solid #56428c;
+    border-radius: 14px;
+    background: #51407e;
+    box-shadow: 0 3px 12px rgb(54 41 92 / 26%);
+    color: #fff;
+  }
+
+  .sidebar-toggle .sidebar-toggle-button:hover {
+    background: #604994;
+    color: #fff;
+  }
+
+  .sidebar-toggle-button span {
+    grid-column: 1;
+    width: 16px;
+    height: 2px;
+    margin: 0;
+    border-radius: 2px;
+  }
+
+  .sidebar-toggle-button span:first-child {
+    grid-row: 2;
+  }
+
+  .sidebar-toggle-button span:nth-child(2) {
+    grid-row: 3;
+  }
+
+  .sidebar-toggle-button span:last-child {
+    grid-row: 4;
+  }
+
+  .sidebar-toggle-button::after {
+    grid-area: 1 / 2 / -1;
+    font-size: .875rem;
+    font-weight: 650;
+    content: "目录";
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle {
+    inset: 0 auto 0 0;
+    border-radius: 0;
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle-button {
+    position: absolute;
+    bottom: max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .4rem));
+    left: .375rem;
+    padding-inline: 0;
+    place-content: center;
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle-button span {
+    grid-area: 3 / 1;
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle-button span:first-child {
+    rotate: 45deg;
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle-button span:nth-child(2),
+  body:has(.sidebar.show) .sidebar-toggle-button::after {
+    display: none;
+  }
+
+  body:has(.sidebar.show) .sidebar-toggle-button span:last-child {
+    rotate: -45deg;
+  }
+}
+
 .markdown-section .home-hero {
   margin-bottom: 1.75rem;
   padding: clamp(12px, 2.5vw, 26px) 0 1.75rem;
