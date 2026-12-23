@@ -7,9 +7,7 @@
     function updateVisibility() {
       frame = 0;
       const scroller = document.scrollingElement;
-      // Exclude room reserved for the controls so short pages stay button-free.
-      const clearance = endOfPage.offsetHeight;
-      const scrollable = scroller.scrollHeight - clearance > scroller.clientHeight + 1;
+      const scrollable = scroller.scrollHeight > scroller.clientHeight + 1;
       controls.hidden = !scrollable;
       document.body.classList.toggle('lunar-can-scroll', scrollable);
     }
@@ -18,14 +16,15 @@
       if (controls && !frame) frame = requestAnimationFrame(updateVisibility);
     }
 
-    function makeButton(label, arrow, goToBottom) {
+    function makeButton(label, goToBottom) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'lunar-scroll-button';
+      button.classList.toggle('lunar-scroll-bottom', goToBottom);
       button.setAttribute('aria-label', label);
       const icon = document.createElement('span');
       icon.setAttribute('aria-hidden', 'true');
-      icon.textContent = arrow;
+      icon.className = 'lunar-scroll-icon';
       button.append(icon);
       button.addEventListener('click', () => {
         window.scrollTo({
@@ -50,7 +49,7 @@
       controls.hidden = true;
       controls.setAttribute('role', 'group');
       controls.setAttribute('aria-label', '页面滚动');
-      controls.append(makeButton('回到顶部', '↑', false), makeButton('跳到底部', '↓', true));
+      controls.append(makeButton('回到顶部', false), makeButton('跳到底部', true));
       document.body.append(controls);
 
       const observer = new ResizeObserver(scheduleVisibility);
