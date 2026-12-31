@@ -56,5 +56,29 @@
       </li>
     </ul>
   </section>
+  <section class="lunar-fit" aria-labelledby="lunar-fit-title">
+    <h2 id="lunar-fit-title">Lunar 适合什么样的群？</h2>
+    <div class="lunar-fit-grid">
+      <div class="lunar-fit-card">
+        <h3><span class="lunar-fit-icon" aria-hidden="true">✓</span>适合</h3>
+        <p>比较冷清或中等活跃的群，希望经常有人能接自己的话。</p>
+      </div>
+      <div class="lunar-fit-card lunar-fit-card-caution">
+        <h3><span class="lunar-fit-icon" aria-hidden="true">!</span>不适合</h3>
+        <p>特别热闹和活跃的群，可能有人会觉得 Bot 抢存在感、话太多。</p>
+      </div>
+    </div>
+  </section>
+  <section class="lunar-pet-entry" aria-labelledby="lunar-pet-entry-title">
+    <div>
+      <h2 id="lunar-pet-entry-title">桌宠模式</h2>
+      <a class="lunar-pet-link" href="#/desktop-pet" target="_blank" rel="noopener">在新标签页查看 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="lunar-pet-art" aria-hidden="true">
+      <div class="lunar-pet-monitor">
+        <img src="./assets/avatar.png" alt="" width="100" height="100">
+      </div>
+    </div>
+  </section>
   <a class="lunar-developer-link" href="#/developer">关于我（About the Developer）</a>
 </div>

@@ -3,4 +3,5 @@
 - [Lunar发言精选](interactions.md)
 - [功能菜单](menu.md)
 - [常见问题](faq.md)
+- [桌宠模式](desktop-pet.md)
 - [关于开发者](developer.md)
